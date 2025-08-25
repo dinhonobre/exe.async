@@ -27,6 +27,7 @@ def sync_view(request):
     http_call_sync()
     return HttpResponse("Blocking HTTP request")
 
+#Exercício
 async def contador_view(request):
     output = ""
     for i in range(1, 6):
